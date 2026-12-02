@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:24:44.340Z",
+ "updated": "2026-12-02T14:57:34.578Z",
  "month": "2026-12",
  "label": "12월 발매",
  "items": [
@@ -53,7 +53,7 @@
     },
     "I": {
      "name": "문구 컬렉션",
-     "note": "전6종 (선택) · 사이즈 클리어파일 A6(3장 세트), 클리어 파일 A7(3장 세트)",
+     "note": "전6종 (선택) · 사이즈 클리어 파일 A6(3장 세트), 클리어 파일 A7(3장 세트)",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107658/8d78f0c6-a949-4f44-8f26-9d8313c6ca41.webp"
     },
     "LAST": {
@@ -198,7 +198,7 @@
     },
     "E": {
      "name": "지퍼 가방 & 스티커",
-     "note": "전 6종(선택)",
+     "note": "전6종(선택)",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107672/b516a5c3-5832-4577-bdfe-de93e9a48111.webp"
     },
     "F": {
@@ -777,7 +777,7 @@
      "img": "https://assets.1kuji.com/uploads/product_item/image/107696/4b225285-30c5-4fbd-9f00-9bb81042a4dd.webp"
     },
     "E": {
-     "name": "쿤캐릭터 아크릴 참～귀살대 ver.～",
+     "name": "쿤 캐릭터 아크릴 참~귀살대 ver.~",
      "note": "전11종 (랜덤) · 크기 약 4cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107697/d4307881-41af-4601-9b32-8848161e216c.webp"
     },
@@ -942,7 +942,7 @@
      "img": "https://assets.1kuji.com/uploads/product_item/image/107112/c43be07e-1104-444a-944d-965873439ecf.webp"
     },
     "B": {
-     "name": "카요코(드레스) 피규어 1/7 Gracemaster",
+     "name": "카요코 (드레스) 피규어 1/7 Gracemaster",
      "note": "전1종 · 크기 약 22cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107113/3e67c104-14f1-42ba-baba-efbd2c11bd10.webp"
     },
@@ -960,6 +960,66 @@
      "name": "히나 (드레스) 피규어 1/7 Gracemaster",
      "note": "크기 약 20cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107116/49b4b9e6-53ad-4287-9b9a-24679f156f37.webp"
+    }
+   }
+  },
+  {
+   "slug": "harrypotter6",
+   "title": "Harry Potter ～Welcome to Hogwarts～",
+   "titleJa": "Harry Potter ～Welcome to Hogwarts～",
+   "img": "https://assets.1kuji.com/uploads/product/image/10810/e3187d38-5f71-46ce-9f14-926918ca60c1.webp",
+   "date": "12월 26일 발매",
+   "day": 26,
+   "prizes": {
+    "A": {
+     "name": "타임 터너 회중 시계",
+     "note": "전1종 · 크기 약 5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107716/834eda69-5701-413e-a686-fce70800f947.webp"
+    },
+    "B": {
+     "name": "호그와트 액세서리 BOX",
+     "note": "전 2종 (선택) ·사이즈 BOX 약 18 cm, 핀즈·참 약 4 cm(3~4개 세트)",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107717/6e6d651b-cd09-4aca-8ee6-acc09d563973.webp"
+    },
+    "C": {
+     "name": "애니버서리 플레이트",
+     "note": "전2종 (선택) · 크기 약 15cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107718/1984c3ef-0db3-49a3-a89d-84aaaa9def0a.webp"
+    },
+    "D": {
+     "name": "호그와트 기숙사 머플러 타올",
+     "note": "전4종 (랜덤) · 크기 약 114cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107719/5724b34f-ff79-4107-b5a1-6c9f636ea399.webp"
+    },
+    "E": {
+     "name": "마법 생물 & 마법 식물 COCOPOCCH!",
+     "note": "전4종 (랜덤) · 크기 약 6.5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107720/4d45eeb9-7b94-4367-a9ec-04041148268a.webp"
+    },
+    "F": {
+     "name": "패트로나스 루미너스 플레이트",
+     "note": "전8종 (랜덤) · 크기 약 10cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107721/1bf864a7-75d2-479d-9d09-894a81b69950.webp"
+    },
+    "G": {
+     "name": "오로라 매직 참",
+     "note": "전7종 (랜덤) · 크기 약 5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107722/44bb1743-8b5c-486d-860e-d41536fe8512.webp"
+    },
+    "H": {
+     "name": "영화 디자인 아트 포스터",
+     "note": "전8종 (선택) · 크기 A3",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107723/e9bc240c-3efe-4348-93a0-e7559cb98ff8.webp"
+    },
+    "I": {
+     "name": "필름 에디션 스티커 세트",
+     "note": "전8종 (선택) · 크기 약 3.5～7cm（5장 세트）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107724/481b6e38-a2fc-484a-b59c-eb951fae9636.webp"
+    },
+    "LAST": {
+     "name": "분류 모자 랜덤 라이트",
+     "note": "크기 약 20cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107725/879b16c6-67ed-4a3e-8689-1b2a930f8a1b.webp"
     }
    }
   }
