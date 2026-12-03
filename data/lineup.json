@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:57:34.578Z",
+ "updated": "2026-12-03T19:23:03.786Z",
  "month": "2026-12",
  "label": "12월 발매",
  "items": [
@@ -220,6 +220,56 @@
      "name": "요정 분수 쿠션",
      "note": "크기 약 38cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107513/0bc2a469-f3ee-4124-a4fa-fad16a32cf17.webp"
+    }
+   }
+  },
+  {
+   "slug": "toloveru_d-2",
+   "title": "To LOVE 루-토라부루-다크니스(재판매)",
+   "titleJa": "To LOVEる-とらぶる-ダークネス（再販売）",
+   "img": "https://assets.1kuji.com/uploads/product/image/10890/d1cd9f31-9a37-4477-afb8-a9a2676137c1.webp",
+   "date": "12월 8일 발매",
+   "day": 8,
+   "prizes": {
+    "A": {
+     "name": "멀티 크로스",
+     "note": "전1종 · 크기 약 170cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107733/0f844a04-c0e8-4940-ada8-874963f09240.webp"
+    },
+    "B": {
+     "name": "금빛 어둠 피규어",
+     "note": "전1종 · 크기 약 17cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107734/c78a31c8-f3e3-4efd-a9ba-75447f5a4b74.webp"
+    },
+    "C": {
+     "name": "빅 아크릴 스탠드",
+     "note": "전4종 (선택) · 크기 약 17.5～20cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107735/5a730892-39fa-4108-888c-99ef45a1cde3.webp"
+    },
+    "D": {
+     "name": "책상 매트",
+     "note": "전2종 (선택) · 크기 약 60cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107736/a8f62c64-a4cb-414a-ba8a-598890ce3e2d.webp"
+    },
+    "E": {
+     "name": "클리어 포스터",
+     "note": "전10종 (선택) · 크기 A3",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107737/a4e72f41-bb42-4363-9058-84be0045b40c.webp"
+    },
+    "F": {
+     "name": "클리어 파일 & 스티커 세트",
+     "note": "전10종 (선택) · 크기 클리어 파일 A4, 스티커 약 8cm（2장 세트）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107738/41a58672-46d6-4c08-83e5-d8b18c535fb0.webp"
+    },
+    "G": {
+     "name": "미니 색지",
+     "note": "전12종 (랜덤) · 크기 약 13cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107739/3863555c-2aa8-4061-8695-56b30901a157.webp"
+    },
+    "LAST": {
+     "name": "모모 베리아 데빌크 피규어",
+     "note": "크기 약 24cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107740/6cd7e48d-b839-4a21-8245-3c6e247bc1fc.webp"
     }
    }
   },
