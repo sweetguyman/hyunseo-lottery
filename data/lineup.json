@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:54:37.431Z",
+ "updated": "2026-12-06T23:59:43.650Z",
  "month": "2026-12",
  "label": "12월 발매",
  "items": [
@@ -113,7 +113,7 @@
     },
     "I": {
      "name": "문구 컬렉션",
-     "note": "전6종 (선택) · 사이즈 클리어파일 A6(3장 세트), 클리어 파일 A7(3장 세트)",
+     "note": "전6종 (선택) · 사이즈 클리어 파일 A6(3장 세트), 클리어 파일 A7(3장 세트)",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107658/8d78f0c6-a949-4f44-8f26-9d8313c6ca41.webp"
     },
     "LAST": {
@@ -457,7 +457,7 @@
      "img": "https://assets.1kuji.com/uploads/product_item/image/107006/aa09bd2c-97b5-4b14-baee-eecb98e24088.webp"
     },
     "E": {
-     "name": "구쉬의 편지 MASTERELIVE COLLECTION",
+     "name": "구쉬에서 온 편지 MASTERELIVE COLLECTION",
      "note": "전1종 · 크기 약 18cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107618/f8f1af18-da97-4901-afbd-fcb4a7ed30c1.webp"
     },
@@ -557,7 +557,7 @@
    "day": 14,
    "prizes": {
     "A": {
-     "name": "육안 오마로 양면 포스터",
+     "name": "육안 코마로 양면 포스터",
      "note": "전1종 · 크기 A1",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107343/bcc0ae31-6c6e-415a-a65f-d137ac0730b0.webp"
     },
@@ -567,7 +567,7 @@
      "img": "https://assets.1kuji.com/uploads/product_item/image/107642/b8cb7002-e976-41a9-9d9f-ad165f4f49e4.webp"
     },
     "C": {
-     "name": "빅 아크릴 스탠드(데루이 아리스)",
+     "name": "빅 아크릴 스탠드(데루이 아스쿠)",
      "note": "전1종 · 크기 약 18cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107643/e690a653-d34a-408a-a5b4-d2a4159f6efb.webp"
     },
@@ -593,7 +593,7 @@
     },
     "H": {
      "name": "캔 배지 & 포토 카드 세트",
-     "note": "전12종 (랜덤) · 사이즈",
+     "note": "전 12종 (랜덤) · 사이즈",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107648/1bcbf88b-4c44-40b9-a660-54aa599acf04.webp"
     },
     "I": {
@@ -752,7 +752,7 @@
      "img": "https://assets.1kuji.com/uploads/product_item/image/107748/d8e0bbb2-6c9a-4762-a1ea-a5f380930418.webp"
     },
     "E": {
-     "name": "아크리얼 스탠드 牡馬 컬렉션",
+     "name": "아크릴 스탠드 牡馬 컬렉션",
      "note": "전 10종(그 중 시크릿 1종・선택할 수 없다) · 사이즈 약 10 cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107749/5bb0d1fa-74e5-499e-a042-450932d4a556.webp"
     },
@@ -823,7 +823,7 @@
     },
     "I": {
      "name": "문구 어소트",
-     "note": "전 8종 (선택) · 사이즈 미니 노트 B6, 팝업 메모 약 8cm, 스티커 약 5.5cm(6장 세트)",
+     "note": "전 8종 (선택) · 사이즈 미니 노트 B6, 팝업 메모 약 8cm, 스티커 약 5.5cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107542/65351cf4-27f3-46a5-8a97-5c6d6c885bac.webp"
     },
     "LAST": {
@@ -922,7 +922,7 @@
      "img": "https://assets.1kuji.com/uploads/product_item/image/107696/4b225285-30c5-4fbd-9f00-9bb81042a4dd.webp"
     },
     "E": {
-     "name": "쿤 캐릭터 아크릴 참~귀살대 ver.~",
+     "name": "쿤캐릭터 아크릴 참～귀살대 ver.～",
      "note": "전11종 (랜덤) · 크기 약 4cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107697/d4307881-41af-4601-9b32-8848161e216c.webp"
     },
@@ -1082,12 +1082,12 @@
    "day": 26,
    "prizes": {
     "A": {
-     "name": "알(드레스) 피규어 1/7 Gracemaster",
+     "name": "알 (드레스) 피규어 1/7 Gracemaster",
      "note": "전1종 · 크기 약 23cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107112/c43be07e-1104-444a-944d-965873439ecf.webp"
     },
     "B": {
-     "name": "카요코 (드레스) 피규어 1/7 Gracemaster",
+     "name": "카요코(드레스) 피규어 1/7 Gracemaster",
      "note": "전1종 · 크기 약 22cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107113/3e67c104-14f1-42ba-baba-efbd2c11bd10.webp"
     },
