@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:25:19.219Z",
+ "updated": "2026-12-10T07:25:38.252Z",
  "month": "2026-12",
  "label": "12월 발매",
  "items": [
@@ -364,7 +364,7 @@
     "E": {
      "name": "스티커 세트",
      "note": "전6종 (선택) · 크기 약 5cm（3장 세트）",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107398/9cd1fcc3-5778-467e-8d64-c530ca6f3be1.webp"
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107398/a601fe3c-dc53-4c1a-9241-7adc0cf8eb75.webp"
     },
     "LAST": {
      "name": "드레스 파우치~스타라이트 학원 유니폼~",
@@ -1100,6 +1100,36 @@
      "name": "사오리 (드레스) 피규어 1/7 Gracemaster",
      "note": "전1종 · 크기 약 24cm",
      "img": "https://assets.1kuji.com/uploads/product_item/image/107115/568688f2-db8a-4529-b4c9-d58c14de797b.webp"
+    },
+    "E": {
+     "name": "하이퍼 메가 쿠션 (드레스 일러스트)",
+     "note": "전1종 · 크기 약 80cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107766/b5afdac3-96f5-41b4-bb98-2c5c1e441811.webp"
+    },
+    "F": {
+     "name": "아크릴 보드 (드레스 일러스트)",
+     "note": "전3종 (선택) · 크기 B5",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107767/35a3815d-b637-446a-8db9-3bc4571eeb76.webp"
+    },
+    "G": {
+     "name": "아크릴 스탠드(드레스 일러스트)",
+     "note": "전9종 (선택) · 크기 약 11cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107768/1fbf26fe-f768-4591-a3a3-131a2d14d641.webp"
+    },
+    "H": {
+     "name": "이벤트 초대장 바람 북보드",
+     "note": "전9종 (선택) · 크기 약 17cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107769/34e173da-bf1f-46c9-8061-d4be4f0e921c.webp"
+    },
+    "I": {
+     "name": "클리어 포스터",
+     "note": "전9종 (선택) · 크기 A4",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107770/58b930d5-22c4-42f6-aacf-623e0e8b28c1.webp"
+    },
+    "J": {
+     "name": "드레스 일러스트 쿤 캐릭터 참",
+     "note": "전9종 (랜덤) · 크기 약 5.5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107771/8fe2bb9a-dbbb-4255-8b29-9d243398ce5b.webp"
     },
     "LAST": {
      "name": "히나 (드레스) 피규어 1/7 Gracemaster",
