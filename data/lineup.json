@@ -1,1200 +1,535 @@
 {
- "updated": "2026-12-29T01:34:14.531Z",
- "month": "2026-12",
- "label": "12월 발매",
+ "updated": "2026-12-31T23:17:08.921Z",
+ "month": "2027-01",
+ "label": "1월 발매",
  "items": [
   {
-   "slug": "naruto11-2",
-   "title": "NARUTO-나루토- 질풍전 히단·카쿠즈편(재판매)",
-   "titleJa": "NARUTO-ナルト- 疾風伝 飛段・角都編（再販売）",
-   "img": "https://assets.1kuji.com/uploads/product/image/10878/dde0e323-2a52-46e0-aa11-4bb07ca90cfe.webp",
-   "date": "12월 3일 발매",
-   "day": 3,
-   "prizes": {
-    "A": {
-     "name": "나라 시카마루 MASTERLISE",
-     "note": "전1종 · 크기 약 25cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107660/4f847b72-2be6-4ca6-8b9b-c5aef57e88a2.webp"
-    },
-    "B": {
-     "name": "사루히 아스마 MASTERLISE",
-     "note": "전1종 · 크기 약 27cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107661/4d3274dd-12c7-48ff-9bf6-587f3f2e3931.webp"
-    },
-    "C": {
-     "name": "히단 MASTERLISE",
-     "note": "전1종 · 크기 약 25cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107662/e3cc5bf7-0fa0-48a4-991c-b69b7fa0b613.webp"
-    },
-    "D": {
-     "name": "카쿠즈 MASTERLISE",
-     "note": "전1종 · 크기 약 26cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107663/40271a44-6db7-4702-9e48-0fa0ea5546ce.webp"
-    },
-    "E": {
-     "name": "러그 매트",
-     "note": "전1종 · 크기 약 45cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107664/a5c2776b-816e-48e6-9033-b47c29b5b545.webp"
-    },
-    "F": {
-     "name": "초코놋코피규어 “새벽”Ver.",
-     "note": "전10종 (랜덤) · 크기 약 4cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107665/b5f73a9d-6d0a-4346-9fa5-b78b3c5891c9.webp"
-    },
-    "G": {
-     "name": "포콧토짱",
-     "note": "전6종 (랜덤) · 크기 약 10cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107666/59f37c70-797b-405a-af79-dc224d56da86.webp"
-    },
-    "H": {
-     "name": "-NARUTO 72 series-아크릴 참",
-     "note": "전9종 (랜덤) · 크기 약 5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107667/05645393-08c6-47df-95fe-62a3c662ef26.webp"
-    },
-    "I": {
-     "name": "버라이어티 스티커",
-     "note": "전 10종 (선택) · 사이즈 양면 스티커 약 18cm, 플레이크 스티커 약 5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107668/f993c1f8-d218-4d3e-b7dc-c1b81ea5547a.webp"
-    },
-    "LAST": {
-     "name": "우즈마키 나루토 풍요·나선수리검 MASTERLISE",
-     "note": "크기 약 25cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107669/f7925ee4-03c8-487d-a4a7-e62113569a1d.webp"
-    }
-   }
-  },
-  {
-   "slug": "choigosim",
-   "title": "체고심",
-   "titleJa": "チェゴシム",
-   "img": "https://assets.1kuji.com/uploads/product/image/10749/051cf684-1a36-4096-b9ff-02b9b517fc6d.webp",
-   "date": "12월 5일 발매",
-   "day": 5,
-   "prizes": {
-    "A": {
-     "name": "우사고심 인형",
-     "note": "전1종 · 크기 약 22cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107650/5f134c88-55c6-4015-87a0-f9966b381d76.webp"
-    },
-    "B": {
-     "name": "고양이 고심 인형 마스코트",
-     "note": "전1종 · 크기 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107651/47c3e753-382c-4680-94ed-f01a89bb7c96.webp"
-    },
-    "C": {
-     "name": "이누 고심 인형 마스코트",
-     "note": "전1종 · 크기 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107652/cdb4560c-db86-4f9b-87db-fd987b71ada9.webp"
-    },
-    "D": {
-     "name": "곰 고심 인형 마스코트",
-     "note": "전1종 · 크기 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107653/707ed438-bcb5-4fb5-a42c-f010dfc68bdb.webp"
-    },
-    "E": {
-     "name": "다채로운 유리 컬렉션",
-     "note": "전3종 (선택) · 크기 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107654/0830ab09-17f8-4a54-ae49-975de8db1442.webp"
-    },
-    "F": {
-     "name": "아크릴 컬렉션",
-     "note": "전 6종 (선택) · 사이즈 룰렛 약 6cm, 참 약 5.5cm, 액세서리 스탠드 약 7cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107655/4b99db7c-ddb6-4a66-8d1c-80351ccb3b7e.webp"
-    },
-    "G": {
-     "name": "오늘도 귀여운 몸과 맛 아소트",
-     "note": "전 6종 (선택)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107656/0917239d-60fa-446e-b4a9-01b3ea1aeab2.webp"
-    },
-    "H": {
-     "name": "스티커 컬렉션",
-     "note": "전6종 (선택) · 크기 약 6cm（4장 세트）",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107657/814bb146-7477-4d56-b08e-26ffbb59ec88.webp"
-    },
-    "I": {
-     "name": "문구 컬렉션",
-     "note": "전6종 (선택) · 사이즈 클리어 파일 A6(3장 세트), 클리어 파일 A7(3장 세트)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107658/8d78f0c6-a949-4f44-8f26-9d8313c6ca41.webp"
-    },
-    "LAST": {
-     "name": "아카짱 고심과 잘자요 쿠션",
-     "note": "크기 약 34cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107659/308969ea-7bdf-460f-b02c-14876d3d198a.webp"
-    }
-   }
-  },
-  {
-   "slug": "kusuriya2",
-   "title": "『극장판 약점의 한사람 망비의 비보』",
-   "titleJa": "『劇場版 薬屋のひとりごと 亡妃の秘宝』",
-   "img": "https://assets.1kuji.com/uploads/product/image/10779/b2863c14-c442-4fd0-a044-59b3fd0b02d8.webp",
-   "date": "12월 5일 발매",
-   "day": 5,
-   "prizes": {
-    "A": {
-     "name": "고양이 고양이 Dioramiquemaster",
-     "note": "전1종 · 크기 약 15cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/106944/849324be-16cf-4a61-8417-97e98aa22540.webp"
-    },
-    "B": {
-     "name": "미오 씨 Dioramiquemaster",
-     "note": "전1종 · 크기 약 16cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/106945/014c4587-fd5a-48df-8b2b-435e1b0dd90d.webp"
-    },
-    "C": {
-     "name": "빅 아크릴 스탠드",
-     "note": "전1종 · 크기 약 16cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107502/fc84fd6d-4658-4e90-83b1-4610981fc946.webp"
-    },
-    "D": {
-     "name": "반짝반짝 마스코트",
-     "note": "전2종 (선택) · 크기 약 10cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107369/776504a5-b29d-429e-afc0-28da6c7d66a8.webp"
-    },
-    "E": {
-     "name": "금속 참",
-     "note": "전5종 (선택) · 크기 약 5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107503/7a240b16-fdbb-4f9f-85da-9c7aabadb928.webp"
-    },
-    "F": {
-     "name": "고무 컬렉션",
-     "note": "전 5종 (선택) · 사이즈 고무 참 약 6cm, 러버 코스터 약 10cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107504/5ae30baf-f5af-4cc8-86bd-897674ee6219.webp"
-    },
-    "G": {
-     "name": "아크릴 스탠드",
-     "note": "전5종 (랜덤) · 크기 약 6.5～8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107505/997f48be-8952-468e-a39f-b25e3e5a18c2.webp"
-    },
-    "H": {
-     "name": "미니 색지",
-     "note": "전5종 (랜덤) · 크기 약 13cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107506/40047477-0b90-4087-8481-3fcc31bc87db.webp"
-    },
-    "LAST": {
-     "name": "고양이 고양이 피규어",
-     "note": "크기 약 18cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/106946/c10f8b29-b724-4d19-b6bf-a6aed366f5de.webp"
-    }
-   }
-  },
-  {
-   "slug": "eva20",
-   "title": "에반게리온 신극장판 : 파",
-   "titleJa": "ヱヴァンゲリヲン新劇場版：破",
-   "img": "https://assets.1kuji.com/uploads/product/image/10790/91a17a7c-cc46-4385-ac6f-806e7707bec4.webp",
-   "date": "12월 5일 발매",
-   "day": 5,
-   "prizes": {
-    "A": {
-     "name": "이카리 신지 & 아야나미 레이 피규어",
-     "note": "전1종 · 크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/106903/958b3ac3-1bf1-4438-9559-a430b07b6ba9.webp"
-    },
-    "B": {
-     "name": "식파 · 아스카 · 랭글리 피규어",
-     "note": "전1종 · 크기 약 16cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/106904/5eccbe0d-a300-4aea-847f-84d77ca78205.webp"
-    },
-    "C": {
-     "name": "渚カヲル 피규어",
-     "note": "전1종 · 크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/106905/851fa65e-8d92-44fa-9cfb-b8bccf108644.webp"
-    },
-    "D": {
-     "name": "아스카의 퍼펫 MASTERELIVE COLLECTION",
-     "note": "전1종 · 크기 약 25cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107586/b8ea343d-25cc-4678-9df2-78250079b649.webp"
-    },
-    "E": {
-     "name": "고무 참",
-     "note": "전10종 (랜덤) · 크기 약 6～6.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107587/045adc41-5910-4dc1-becd-55705529e6a7.webp"
-    },
-    "F": {
-     "name": "캔버스 스타일 보드",
-     "note": "전8종 (선택) · 크기 A5",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107588/6fcfc0a2-822b-4f1d-91e3-650449e75e29.webp"
-    },
-    "G": {
-     "name": "클리어 파일 & 스티커 세트",
-     "note": "전8종 (선택) · 크기 클리어 파일 A4, 스티커 약 6cm（2장 세트）",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107589/10611929-3be4-40ca-8693-e66df4a39f29.webp"
-    },
-    "LAST": {
-     "name": "에반게리온 2호기 피규어",
-     "note": "크기 머리까지 약 24cm(전고약 30cm)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/106906/4f1eda26-5637-40ab-9b22-cee5d3bbb8ce.webp"
-    }
-   }
-  },
-  {
-   "slug": "zelda5",
-   "title": "젤다의 전설 하이랄 컬렉션",
-   "titleJa": "ゼルダの伝説 ハイラルコレクション",
-   "img": "https://assets.1kuji.com/uploads/product/image/10841/734d3b2d-c299-45a5-b091-faa5babb7800.webp",
-   "date": "12월 5일 발매",
-   "day": 5,
-   "prizes": {
-    "A": {
-     "name": "마스터 소드 알람 시계",
-     "note": "전1종 · 크기 약 23cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107511/df39d30b-bd0d-4142-a518-c7716021d909.webp"
-    },
-    "B": {
-     "name": "루피 첨부 쯔보형 저금통(사운드 첨부)",
-     "note": "전1종 · 크기 약 18cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107512/96173526-1a49-44d1-b456-7d644154f29b.webp"
-    },
-    "C": {
-     "name": "심장 그릇 찻잔",
-     "note": "전1종 · 크기 약 14cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107670/7cc8f0bb-45c8-40cc-a4f1-b07306900eb8.webp"
-    },
-    "D": {
-     "name": "아키 빈의 유리",
-     "note": "전3종 (선택) · 크기 약 7.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107671/82131381-ac86-41d1-a8f2-0e8c78a13dc9.webp"
-    },
-    "E": {
-     "name": "지퍼 가방 & 스티커",
-     "note": "전 6종(선택)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107672/b516a5c3-5832-4577-bdfe-de93e9a48111.webp"
-    },
-    "F": {
-     "name": "문구",
-     "note": "전6종 (선택) · 사이즈 마스킹 테이프 약 2cm×3m(2개 세트), 메모장 약 11cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107673/e3655321-44f2-4ce1-a031-fe62ead0a386.webp"
-    },
-    "G": {
-     "name": "젓가락",
-     "note": "전5종 (선택) · 크기 약 5～6.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107674/eb3e3c3c-ee49-435e-b429-1cf070358797.webp"
-    },
-    "H": {
-     "name": "포켓 핏 손수건",
-     "note": "전7종 (선택) · 크기 약 23cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107675/9c4444da-c927-4eb9-84a8-b779cd89ed5f.webp"
-    },
-    "LAST": {
-     "name": "요정 분수 쿠션",
-     "note": "크기 약 38cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107513/0bc2a469-f3ee-4124-a4fa-fad16a32cf17.webp"
-    }
-   }
-  },
-  {
-   "slug": "toloveru_d-2",
-   "title": "To LOVE 루-토라부루-다크니스(재판매)",
-   "titleJa": "To LOVEる-とらぶる-ダークネス（再販売）",
-   "img": "https://assets.1kuji.com/uploads/product/image/10890/d1cd9f31-9a37-4477-afb8-a9a2676137c1.webp",
-   "date": "12월 8일 발매",
+   "slug": "bocchitherock5",
+   "title": "アニメ「ぼっち・ざ・ろっく！」VOLUME ５",
+   "titleJa": "アニメ「ぼっち・ざ・ろっく！」VOLUME ５",
+   "img": "https://assets.1kuji.com/uploads/product/image/10732/f7ee66bd-d2c7-4fc5-80ac-ee0c11dff909.webp",
+   "date": "1월 8일 발매",
    "day": 8,
    "prizes": {
     "A": {
-     "name": "멀티 크로스",
-     "note": "전1종 · 크기 약 170cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107733/0f844a04-c0e8-4940-ada8-874963f09240.webp"
+     "name": "後藤ひとり 피규어 1/7 Gracemaster",
+     "note": "전1종 · 크기 약 21cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/106997/bf3087af-5cce-45cd-bf2c-b36b17bf0059.webp"
     },
     "B": {
-     "name": "금빛 어둠 피규어",
-     "note": "전1종 · 크기 약 17cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107734/c78a31c8-f3e3-4efd-a9ba-75447f5a4b74.webp"
+     "name": "伊地知虹夏 피규어 1/7 Gracemaster",
+     "note": "전1종 · 크기 약 21cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/106998/c8860105-4330-4c19-9796-1d37bd0f24ca.webp"
     },
     "C": {
-     "name": "빅 아크릴 스탠드",
-     "note": "전4종 (선택) · 크기 약 17.5～20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107735/5a730892-39fa-4108-888c-99ef45a1cde3.webp"
-    },
-    "D": {
-     "name": "책상 매트",
-     "note": "전2종 (선택) · 크기 약 60cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107736/a8f62c64-a4cb-414a-ba8a-598890ce3e2d.webp"
-    },
-    "E": {
-     "name": "클리어 포스터",
-     "note": "전10종 (선택) · 크기 A3",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107737/a4e72f41-bb42-4363-9058-84be0045b40c.webp"
-    },
-    "F": {
-     "name": "클리어 파일 & 스티커 세트",
-     "note": "전10종 (선택) · 크기 클리어 파일 A4, 스티커 약 8cm（2장 세트）",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107738/41a58672-46d6-4c08-83e5-d8b18c535fb0.webp"
-    },
-    "G": {
-     "name": "미니 색지",
-     "note": "전12종 (랜덤) · 크기 약 13cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107739/3863555c-2aa8-4061-8695-56b30901a157.webp"
-    },
-    "LAST": {
-     "name": "모모 베리아 데빌크 피규어",
-     "note": "크기 약 24cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107740/6cd7e48d-b839-4a21-8245-3c6e247bc1fc.webp"
-    }
-   }
-  },
-  {
-   "slug": "aikatsu8",
-   "title": "초콧토 아이카츠! 앙코르 ~ 목표 ☆ 최고의 무대! ~",
-   "titleJa": "ちょこっと アイカツ！アンコール～めざせ☆最高のステージ！～",
-   "img": "https://assets.1kuji.com/uploads/product/image/10815/24fe4ddc-c7d5-4424-9566-985696f58a8a.webp",
-   "date": "12월 10일 발매",
-   "day": 10,
-   "prizes": {
-    "A": {
-     "name": "오리지널 멀티 바인더",
-     "note": "전1종 · 크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107397/705c9b61-da78-494e-8b95-d8b7897d9da9.webp"
-    },
-    "B": {
-     "name": "카드★가방참①",
-     "note": "전 8종 (선택) · 사이즈 체인 부분 약 19cm, 아크릴 부품 부분 약 4cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107545/e277af53-3219-47d2-b974-d1883eca6522.webp"
-    },
-    "C": {
-     "name": "카드★가방참②",
-     "note": "전 8종 (선택) · 사이즈 체인 부분 약 19cm, 아크릴 부품 부분 약 4cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107546/50bd8df6-6550-4d8b-aee7-3a13284ede8c.webp"
-    },
-    "D": {
-     "name": "아이카츠! 카드(한정 카드) 첨부★아이카츠! 앙코르 카드 케이스",
-     "note": "전 6종 (선택) · 사이즈 카드 케이스 약 9.5cm, 아이카츠! 카드 약 8.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107548/f1101080-d037-4779-aa12-fa80f98942dd.webp"
-    },
-    "E": {
-     "name": "스티커 세트",
-     "note": "전6종 (선택) · 크기 약 5cm（3장 세트）",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107398/a601fe3c-dc53-4c1a-9241-7adc0cf8eb75.webp"
-    },
-    "LAST": {
-     "name": "드레스 파우치~스타라이트 학원 유니폼~",
-     "note": "크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107399/9e97c445-39af-4387-9835-42d8f7bbe94f.webp"
-    }
-   }
-  },
-  {
-   "slug": "gkmas07",
-   "title": "학원 아이돌 마스터 Part7",
-   "titleJa": "学園アイドルマスター Part7",
-   "img": "https://assets.1kuji.com/uploads/product/image/10800/b8782bb7-0323-419e-93a2-8be54582a15e.webp",
-   "date": "12월 12일 발매",
-   "day": 12,
-   "prizes": {
-    "A": {
-     "name": "카츠라기 리리아 피규어 1/7 Gracemaster",
+     "name": "山田リョウ 피규어 1/7 Gracemaster",
      "note": "전1종 · 크기 약 22cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107595/2479a90d-57fe-4494-a8e7-992cc9e06c70.webp"
-    },
-    "B": {
-     "name": "시운 청 여름 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 23cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107596/e4e170c4-0e7d-4ec3-9c82-936cca88abc6.webp"
-    },
-    "C": {
-     "name": "히메사키 리와 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 23.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107597/e8283553-65c3-4524-a203-e60367cda874.webp"
+     "img": "https://assets.1kuji.com/uploads/product_item/image/106999/ac1dfadf-7212-4533-80b9-18c439c7c7d6.webp"
     },
     "D": {
-     "name": "반짝반짝 마스코트",
-     "note": "전3종 (선택) · 크기 약 9cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107598/26efcfd6-c991-41fa-872f-d6a13e53869c.webp"
+     "name": "喜多郁代 피규어 1/7 Gracemaster",
+     "note": "전1종 · 크기 약 21cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107000/2dc35979-57b5-410b-b37c-7bc2c9e000ee.webp"
     },
     "E": {
-     "name": "그려진 미니 미니 스탠드",
-     "note": "전13종 (선택) · 크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107599/3afc88f8-856a-4818-8b40-4ba58cc762a2.webp"
+     "name": "バストアップアクリルボード（後藤ひとり）",
+     "note": "전1종 · 크기 약 17cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107867/61af5c5a-d5d0-4c93-9667-e4857beedf25.webp"
     },
     "F": {
-     "name": "그려진 고무 참",
-     "note": "전13종 (선택) · 크기 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107600/9a572bd1-1c2b-42d0-b837-5647c6784824.webp"
+     "name": "バストアップアクリルボード（伊地知虹夏）",
+     "note": "전1종 · 크기 약 17cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107868/486330e3-205d-41f1-88e8-bde12c473fb1.webp"
     },
     "G": {
-     "name": "드로잉 클리어 파일 & 스티커",
-     "note": "전13종 (선택) · 크기 클리어 파일 A4, 스티커 약 10cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107601/afaf6904-84ad-493a-98c4-b9463821980d.webp"
+     "name": "バストアップアクリルボード（山田リョウ）",
+     "note": "전1종 · 크기 약 17cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107869/41491fc6-7d3d-40bf-ba1b-b6fffe8c50dd.webp"
     },
     "H": {
-     "name": "드로잉 아크리얼 스탠드",
-     "note": "전13종 (랜덤) · 크기 약 9cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107602/eb87078d-fb94-4c45-acc4-420abeeffa47.webp"
-    },
-    "LAST": {
-     "name": "시운 청 여름 피규어 1/7 Gracemaster Last One Ver.",
-     "note": "크기 약 23cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107603/45aabe45-7442-4986-803f-323eaa99f1e5.webp"
-    }
-   }
-  },
-  {
-   "slug": "konjiki-no-gash",
-   "title": "황금 구이! !",
-   "titleJa": "金色のガッシュ！！",
-   "img": "https://assets.1kuji.com/uploads/product/image/10806/7021f600-fa91-493b-9de5-732082f1fd4f.webp",
-   "date": "12월 12일 발매",
-   "day": 12,
-   "prizes": {
-    "A": {
-     "name": "구쉬 벨 MASTERLISE",
-     "note": "전2종 (랜덤) · 크기 약 12cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107003/41b712ad-eef1-4612-872a-22f566644284.webp"
-    },
-    "B": {
-     "name": "타카미네 청면 MASTERLISE",
-     "note": "전1종 · 크기 약 24cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107004/7bd8f038-7ee2-4bcf-b657-2e9e023af1f8.webp"
-    },
-    "C": {
-     "name": "캔쵸메 MASTERLISE",
-     "note": "전1종 · 크기 약 12cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107005/711eb104-6d23-4d66-a5c3-9d639fa9e6da.webp"
-    },
-    "D": {
-     "name": "파르코 포르고레 MASTERLISE",
-     "note": "전1종 · 크기 약 27cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107006/aa09bd2c-97b5-4b14-baee-eecb98e24088.webp"
-    },
-    "E": {
-     "name": "구쉬의 편지 MASTERELIVE COLLECTION",
-     "note": "전1종 · 크기 약 18cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107618/f8f1af18-da97-4901-afbd-fcb4a7ed30c1.webp"
-    },
-    "F": {
-     "name": "노트",
-     "note": "전4종 (선택) · 크기 B6",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107619/dd2640a8-0cf4-4f4e-8308-c35a912e84b7.webp"
-    },
-    "G": {
-     "name": "러버 코스터",
-     "note": "전8종 (랜덤) · 크기 약 11cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107620/ce91303f-9da7-49a6-8cf8-97bef53b2733.webp"
-    },
-    "H": {
-     "name": "캔버스 스타일 보드",
-     "note": "전16종 (랜덤) · 크기 A5",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107621/d9b1a46c-f90b-4228-a996-1fac47c2318e.webp"
-    },
-    "LAST": {
-     "name": "바오우 자켈가피규어",
-     "note": "크기 약 30cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107617/f0be7c7c-82d8-44cc-aca5-8d3630745c0a.webp"
-    }
-   }
-  },
-  {
-   "slug": "pk30th_1-2",
-   "title": "Pokémon 30th ANNIVERSARY vol.1(재판매)",
-   "titleJa": "Pokémon 30th ANNIVERSARY vol.1（再販売）",
-   "img": "https://assets.1kuji.com/uploads/product/image/10813/1fba524f-df93-45bb-9518-5fbb687b25b6.webp",
-   "date": "12월 14일 발매",
-   "day": 14,
-   "prizes": {
-    "A": {
-     "name": "30주년 기념 아크릴 시계",
-     "note": "전1종 · 크기 약 18cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107012/95cbc79e-ea10-4e76-b9bf-5bc5c9c6185b.webp"
-    },
-    "B": {
-     "name": "피카츄 30주년 기념 플레이트",
-     "note": "전1종 · 크기 약 19cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107013/0032ef61-d8ec-4c4d-962f-9d7786e46278.webp"
-    },
-    "C": {
-     "name": "칸토 지방 여행의 3마리 인형",
-     "note": "전3종 (선택) · 크기 약 15cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107014/2b603b1d-3489-4249-8cf2-aa6ab8b72db5.webp"
-    },
-    "D": {
-     "name": "죠우토 지방 여행의 3마리 인형",
-     "note": "전3종 (선택) · 크기 약 16cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107015/88ca89a1-d5fd-4d5e-aa33-099c49c2e30c.webp"
-    },
-    "E": {
-     "name": "호웬 지방 여행의 3 마리 인형",
-     "note": "전3종 (선택) · 크기 약 13～16cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107016/b400bdeb-0f6b-408f-a313-ce2d7db64140.webp"
-    },
-    "F": {
-     "name": "신오 지방 여행의 3 마리 인형",
-     "note": "전3종 (선택) · 크기 약 15cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107017/c5798508-f3a5-4db8-9704-da6e78445768.webp"
-    },
-    "G": {
-     "name": "30주년 기념 유리",
-     "note": "전3종 (선택) · 크기 약 14cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107018/6daedb5e-a87d-4758-ab1b-1f1b0c803947.webp"
-    },
-    "H": {
-     "name": "핸드 타올",
-     "note": "전5종 (선택) · 크기 약 23cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107019/20ed6e0a-e9d3-4bb9-999d-ccc1fbf2573a.webp"
+     "name": "バストアップアクリルボード（喜多郁代）",
+     "note": "전1종 · 크기 약 17cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107870/ff5cf0a1-be40-4383-a0e7-7b0900d2324c.webp"
     },
     "I": {
-     "name": "고무 컬렉션",
-     "note": "전 6종 (선택) · 사이즈 타이 약 13cm, 코스터 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107020/d1bec372-6be2-45a2-b5dc-6e50da663896.webp"
+     "name": "バストアップアクリルボード（廣井きくり）",
+     "note": "전1종 · 크기 약 17cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107871/db45c4fe-4a3f-4bd9-9761-eb9aa140d296.webp"
     },
     "J": {
-     "name": "30주년 기념 메탈 참",
-     "note": "전12종 (랜덤) · 크기 약 4cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107021/fe6e4499-20dd-4440-b238-01dc93dc7440.webp"
+     "name": "아크릴 스탠드",
+     "note": "전5종 (랜덤) · 크기 약 11cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107872/f97121b3-8815-4c45-a25e-f9e2ba030d19.webp"
+    },
+    "K": {
+     "name": "おなまえバッジ",
+     "note": "전5종 (선택) · 크기 약 6cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107873/488ada75-fff4-49b4-8449-f8d37112785c.webp"
+    },
+    "L": {
+     "name": "ラバー참",
+     "note": "전7종 (선택) · 크기 약 6cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107874/42177ce9-f57a-4277-b353-94e2af22471e.webp"
+    },
+    "M": {
+     "name": "クリア포스터",
+     "note": "전10종 (선택) · 크기 A3",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107875/8c6b02f6-c31f-431e-9fc7-579562774669.webp"
     },
     "LAST": {
-     "name": "피카츄 (수컷 스가타) 30주년 기념 인형",
-     "note": "크기 약 50cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107022/ddaf32ec-d8a5-410a-9acd-29845b0a30da.webp"
+     "name": "廣井きくり 피규어 1/7 Gracemaster",
+     "note": "크기 약 22cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107001/4be6f32a-fe3c-4232-852f-24ead5767ca0.webp"
     }
    }
   },
   {
-   "slug": "seitokainoana",
-   "title": "학생회에도 구멍이 있습니다!",
-   "titleJa": "生徒会にも穴はある!",
-   "img": "https://assets.1kuji.com/uploads/product/image/10819/204069ab-8cf3-4604-88dc-500cae698452.webp",
-   "date": "12월 14일 발매",
-   "day": 14,
+   "slug": "minimoni",
+   "title": "초콧토 ミニモニ。 ～たのしいくじをひくのだぴょん！～",
+   "titleJa": "ちょこっと ミニモニ。 ～たのしいくじをひくのだぴょん！～",
+   "img": "https://assets.1kuji.com/uploads/product/image/10835/2adfcc41-b94f-4de1-a5a2-49a6bee775fb.webp",
+   "date": "1월 8일 발매",
+   "day": 8,
    "prizes": {
     "A": {
-     "name": "육안 오마로 양면 포스터",
-     "note": "전1종 · 크기 A1",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107343/bcc0ae31-6c6e-415a-a65f-d137ac0730b0.webp"
+     "name": "あの頃のミニモニ。テレフォンパスケース",
+     "note": "전1종 · 크기 パスケース 약 14cm, イラストシート 약 8cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107760/0c72d58d-740f-4a12-8123-29a72dd4b0ab.webp"
     },
     "B": {
-     "name": "빅 아크릴 스탠드(고토 후부스코)",
-     "note": "전1종 · 크기 약 17cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107642/b8cb7002-e976-41a9-9d9f-ad165f4f49e4.webp"
+     "name": "じゃんっぽーズゆびぐるみ ミニモちゃん",
+     "note": "전1종 · 크기 약 7cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107761/2b2f4e34-59ff-4766-90c0-b60a0f093742.webp"
     },
     "C": {
-     "name": "빅 아크릴 스탠드(데루이 아리스)",
-     "note": "전1종 · 크기 약 18cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107643/e690a653-d34a-408a-a5b4-d2a4159f6efb.webp"
+     "name": "ぺたぺたシール帳だぴょん！",
+     "note": "전1종 · 크기 シール帳 약 14cm, リフィル 약 13cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107762/0b3ea9a9-8560-4738-b396-2c5dd8838ca8.webp"
     },
     "D": {
-     "name": "빅 아크릴 스탠드 (꼬리 새)",
-     "note": "전1종 · 크기 약 17cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107644/3dc6b4d5-3d89-4d84-8ec7-8db5c1d775bf.webp"
+     "name": "ミニモニ。いっぱい♪ ぷくぷくシール",
+     "note": "전8종 (선택) · 크기 약 17cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107763/49bc5e68-7167-4422-8c26-5694a7bed1c1.webp"
     },
     "E": {
-     "name": "빅 아크릴 스탠드(육안 오마로)",
-     "note": "전1종 · 크기 약 15cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107645/f35af8c3-0d1e-4040-9e68-629af37a30a8.webp"
-    },
-    "F": {
-     "name": "빅 아크릴 스탠드(히라츠카 민심)",
-     "note": "전1종 · 크기 약 19cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107646/e3d39893-2fdb-42e7-88e8-bb7c11a58802.webp"
-    },
-    "G": {
-     "name": "빅 아크릴 스탠드(고토 후키 마유키)",
-     "note": "전1종 · 크기 약 19cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107647/25940a7c-9095-416b-beb9-f8863cd23f6e.webp"
-    },
-    "H": {
-     "name": "캔 배지 & 포토 카드 세트",
-     "note": "전12종 (랜덤) · 사이즈",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107648/1bcbf88b-4c44-40b9-a660-54aa599acf04.webp"
-    },
-    "I": {
-     "name": "쿤 캐릭터 아크릴 참",
-     "note": "전13종 (선택) · 크기 약 4.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107649/fe6a62fc-e18b-4c2a-9592-35e7154feb33.webp"
+     "name": "クリアラバー참",
+     "note": "전8종 (선택) · 크기 약 4cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107764/9136b2cc-0bd7-43f2-bd8b-b21696216b2d.webp"
     },
     "LAST": {
-     "name": "리쿠 오쿠 코마로 버스트 업 아크릴 보드",
-     "note": "크기 약 24cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107344/8ee57dee-60f5-4e2b-86ee-caf3042fc7bc.webp"
+     "name": "衣装風ワンハンドトートバッグ",
+     "note": "크기 약 28cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107765/0e514da2-8eda-40bf-9acf-4a532eecaef5.webp"
     }
    }
   },
   {
-   "slug": "5Hanayome22",
-   "title": "오등분의 신부* ~beachside memories~",
-   "titleJa": "五等分の花嫁＊ 〜beachside memories〜",
-   "img": "https://assets.1kuji.com/uploads/product/image/10734/271f0de1-79f5-4c9f-a566-5b86b8754255.webp",
-   "date": "12월 16일 발매",
+   "slug": "natsume49",
+   "title": "夏目友人帳 ぽかぽか冬のひととき",
+   "titleJa": "夏目友人帳 ぽかぽか冬のひととき",
+   "img": "https://assets.1kuji.com/uploads/product/image/10775/36a5f594-618d-470a-91f8-0532e4730f5b.webp",
+   "date": "1월 9일 발매",
+   "day": 9,
+   "prizes": {
+    "A": {
+     "name": "ニャンコ先生 猫鍋まったり陶磁器製加湿器",
+     "note": "전1종 · 크기 약 14cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107794/a4c081fc-d13d-4fde-a808-167b71b3c555.webp"
+    },
+    "B": {
+     "name": "斑のもこもこルームシューズ",
+     "note": "전1종 · 크기 약 25cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107795/df0f450c-f723-442f-b847-1ab89caeff6f.webp"
+    },
+    "C": {
+     "name": "冬の日인형マスコット",
+     "note": "전2종 (선택) · 크기 약 12cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107796/c3f61a72-fbd8-42f1-a1c4-4aad49858bad.webp"
+    },
+    "D": {
+     "name": "ニャンコ先生 ほっこり머그컵",
+     "note": "전1종 · 크기 약 8.5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107797/a8650626-503b-4511-91e2-14e366f2a585.webp"
+    },
+    "E": {
+     "name": "陶磁器アソート",
+     "note": "전3종 (선택) · 크기 ボウル 약 10cm, れんげ 약 14cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107798/ea2861d2-5142-441a-a70b-11d59b74b66b.webp"
+    },
+    "F": {
+     "name": "巾着ポーチアソート",
+     "note": "전6종 (선택) · 크기 약 15cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107799/812797c8-cc9b-4e50-a583-e665e31b69e9.webp"
+    },
+    "G": {
+     "name": "ステーショナリーアソート",
+     "note": "전6종 (선택) · 크기 メモ A6, 付箋 약 8cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107800/ba7bd9a1-fcfa-4615-91f1-e6c114061090.webp"
+    },
+    "H": {
+     "name": "핸드 타올コレクション",
+     "note": "전6종 (선택) · 크기 약 22cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107801/f8fcdb32-f5fa-40c0-90fb-06761569700b.webp"
+    },
+    "LAST": {
+     "name": "ぽかぽか土鍋",
+     "note": "크기 약 19cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107802/78d0d23d-5009-4358-9bfc-cc85ffe59015.webp"
+    }
+   }
+  },
+  {
+   "slug": "hololive-fs",
+   "title": "ホロライブ ～Fairy tale Style～",
+   "titleJa": "ホロライブ ～Fairy tale Style～",
+   "img": "https://assets.1kuji.com/uploads/product/image/10803/e4ecf0bc-361b-417f-8414-859c93287d76.webp",
+   "date": "1월 9일 발매",
+   "day": 9,
+   "prizes": {
+    "LAST": {
+     "name": "アクリルボード付きボイスクロック",
+     "note": "크기 アクリル部分 약 20cm, 時計部分 약 24cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107836/d17f66ac-b13f-4926-b965-5d99f2520aa6.webp"
+    }
+   }
+  },
+  {
+   "slug": "onep106",
+   "title": "ワンピース IMPACT LOG",
+   "titleJa": "ワンピース IMPACT LOG",
+   "img": "https://assets.1kuji.com/uploads/product/image/10827/d92bae4a-8aca-4c5a-b324-d5624bbc3a21.webp",
+   "date": "1월 9일 발매",
+   "day": 9,
+   "prizes": {
+    "A": {
+     "name": "몽키 D. 루피VSチャルロス聖 Revible Moment",
+     "note": "전1종 · 크기 高さ 약 18cm, 奥行 약 22cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107202/0a26ce3e-931a-4d9d-91c4-c508c2be978f.webp"
+    },
+    "B": {
+     "name": "ポートガス・D・エース-炎帝- Revible Moment",
+     "note": "전1종 · 크기 약 31cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107203/59b6f6fc-f411-456b-b188-255ed818b994.webp"
+    },
+    "C": {
+     "name": "ロロノア・ゾロ＆ウソップ-名刀・鼻嵐- Revible Moment",
+     "note": "전1종 · 크기 약 23cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107204/ab60228e-3eee-4c29-b351-32314f944c15.webp"
+    },
+    "D": {
+     "name": "ペローナVSウソップ Revible Moment",
+     "note": "전1종 · 크기 ペローナ 약 26.5cm, ウソップ 약 8cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107205/c2d18867-9d1d-4205-a993-d7982c78a853.webp"
+    },
+    "E": {
+     "name": "技名アクリル二連참",
+     "note": "전8종 (선택) · 크기 약 6～8cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107807/9c0073bd-973c-4cb5-aaf1-d381b272047a.webp"
+    },
+    "F": {
+     "name": "핸드 타올",
+     "note": "전5종 (선택) · 크기 약 23cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107808/3dbc579c-9610-4d7f-8f37-e761f73aa4f1.webp"
+    },
+    "G": {
+     "name": "メタリック포스터",
+     "note": "전10종 (선택) · 크기 A3",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107809/7691a005-8213-4623-9bb7-ba33d682a949.webp"
+    },
+    "H": {
+     "name": "ビッグラバー참",
+     "note": "전10종 (선택) · 크기 약 10cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107810/81161d4e-6a9d-49d3-ab9a-7baaf70d14c1.webp"
+    },
+    "LAST": {
+     "name": "ONE PIECE THE GIGANT NAME",
+     "note": "크기 약 45cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107206/71fcca9b-4e35-4924-b570-2030c27dcf34.webp"
+    }
+   }
+  },
+  {
+   "slug": "gundam-seed",
+   "title": "機動戦士ガンダムSEED FREEDOM & FREEDOM ZERO",
+   "titleJa": "機動戦士ガンダムSEED FREEDOM & FREEDOM ZERO",
+   "img": "https://assets.1kuji.com/uploads/product/image/10808/3ac1dcf2-7a56-4569-9d52-5d1d59d933b0.webp",
+   "date": "1월 16일 발매",
    "day": 16,
    "prizes": {
     "A": {
-     "name": "나카노 이치카 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 22cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107490/b6ea3695-ef9e-44d4-b6b9-362d7041b209.webp"
+     "name": "シン・アスカ MASTERLISE",
+     "note": "전1종 · 크기 약 24cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107427/5e82bd15-84de-4f48-bb11-1e02b4e5245a.webp"
     },
     "B": {
-     "name": "나카노 니노 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 22cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107491/85018cbc-6ec7-4e89-b63d-51fee2c1bd4b.webp"
-    },
-    "C": {
-     "name": "나카노 산케이 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 22cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107492/246062c2-5b90-4510-ad16-1bae4407e09b.webp"
-    },
-    "D": {
-     "name": "나카노 요바 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 22cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107493/063d190e-eb31-459e-ba85-b6128d508315.webp"
-    },
-    "E": {
-     "name": "나카노 오월 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 22cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107494/4acd62f6-f1a8-477b-af01-f296b4ffaa0a.webp"
-    },
-    "F": {
-     "name": "버스트업 아크릴 보드",
-     "note": "전5종 (선택) · 크기 약 31～37cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107629/25710ac7-df12-4205-8a4d-0860b2474feb.webp"
-    },
-    "G": {
-     "name": "빅 아크릴 스탠드(비치 일러스트)",
-     "note": "전10종 (선택) · 크기 약 26cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107630/772695fe-16c3-4589-b465-8368ed6b31eb.webp"
-    },
-    "H": {
-     "name": "빅 아크릴 스탠드(허니문 일러스트)",
-     "note": "전5종 (선택) · 크기 약 25cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107631/2e184020-ffd1-4ad0-b104-cc94bffb6a74.webp"
-    },
-    "LAST": {
-     "name": "라이트 업 아크릴 아트",
-     "note": "크기 약 21cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107632/f8608170-e07b-457c-b2b5-07b26cacae34.webp"
-    }
-   }
-  },
-  {
-   "slug": "ranma3",
-   "title": "TV 애니메이션 “란마 1/2” ~중화 컬렉션~",
-   "titleJa": "TVアニメ「らんま1/2」 ～中華コレクション～",
-   "img": "https://assets.1kuji.com/uploads/product/image/10780/b4c8e085-a979-4a08-8dfe-d8556616483d.webp",
-   "date": "12월 18일 발매",
-   "day": 18,
-   "prizes": {
-    "A": {
-     "name": "그려진 아크릴 보드",
-     "note": "전1종 · 크기 B5",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107370/c9bde303-6af0-43f6-a3d5-b2a306a5f166.webp"
-    },
-    "B": {
-     "name": "란마 피규어",
-     "note": "전 1종 · 사이즈 의자 포함 약 18cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107371/04ed309b-0a59-4b82-b777-5841c5fe6130.webp"
-    },
-    "C": {
-     "name": "P짱다코인형",
-     "note": "전1종 · 크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107701/66f652ca-b1a9-4d0a-9e27-7fe63086f33c.webp"
-    },
-    "D": {
-     "name": "고양이 반점 플래터",
-     "note": "전1종 · 크기 약 19cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107702/ffcd170c-bccc-4338-b8f0-afe85926dc58.webp"
-    },
-    "E": {
-     "name": "마시는 찻잔",
-     "note": "전3종 (랜덤) · 크기 약 5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107703/cba5ae99-5118-4225-8246-7d20d939b0fc.webp"
-    },
-    "F": {
-     "name": "건착 파우치",
-     "note": "전3종 (선택) · 크기 약 15cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107704/72f962e3-ed11-4af1-b386-426a55ad0e3b.webp"
-    },
-    "G": {
-     "name": "술과 함께",
-     "note": "전7종(선택) ·사이즈 아크릴 부분 약 4 cm, 전체 길이 약 9 cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107705/d7d3bb30-8844-4c7b-ae63-5f2a9eaf6f46.webp"
-    },
-    "H": {
-     "name": "자수 캔 배지",
-     "note": "전7종 (랜덤) · 크기 약 5.6cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107706/f7e3ef5a-13c0-41ac-bf23-57c54d0075b6.webp"
-    },
-    "I": {
-     "name": "클리어 포스터",
-     "note": "전6종 (선택) · 크기 A4",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107707/b6e1589d-0069-4b91-b904-fc04bd87df7b.webp"
-    },
-    "LAST": {
-     "name": "샴푸 피규어",
-     "note": "크기 의자 포함 약 19cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107372/d579d7eb-856e-43cc-a7d6-c8343a6e1f52.webp"
-    }
-   }
-  },
-  {
-   "slug": "jra",
-   "title": "사라브레드 제1R",
-   "titleJa": "サラブレッド 第1R",
-   "img": "https://assets.1kuji.com/uploads/product/image/10801/d27e363c-071d-403b-8919-b6c41c774977.webp",
-   "date": "12월 18일 발매",
-   "day": 18,
-   "prizes": {
-    "A": {
-     "name": "딥 임팩트 피규어",
-     "note": "전1종 · 크기 약 17cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107677/62355635-2b81-4097-9464-04d40f664726.webp"
-    },
-    "B": {
-     "name": "우승 레이타올",
-     "note": "전2종 (선택) · 크기 약 260cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107746/c936029b-1e4c-4dfe-9852-3a225a55c65b.webp"
-    },
-    "C": {
-     "name": "효과 톤",
-     "note": "전3종 (선택) · 크기 약 6cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107747/53423e26-9d11-40d1-a55b-526677e9d8d4.webp"
-    },
-    "D": {
-     "name": "초코놋코피규어",
-     "note": "전8종 (랜덤) · 크기 약 4cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107748/d8e0bbb2-6c9a-4762-a1ea-a5f380930418.webp"
-    },
-    "E": {
-     "name": "아크릴 스탠드 牡馬 컬렉션",
-     "note": "전 10종(그 중 시크릿 1종・선택할 수 없다) · 사이즈 약 10 cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107749/5bb0d1fa-74e5-499e-a042-450932d4a556.webp"
-    },
-    "F": {
-     "name": "아크리얼 스탠드 암말 컬렉션",
-     "note": "전 10종(그 중 시크릿 1종・선택할 수 없다) · 사이즈 약 10 cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107750/1794dc57-32b8-4d7e-b9d1-59a37c2aa750.webp"
-    },
-    "G": {
-     "name": "문구 어소트",
-     "note": "전10종 (선택) · 사이즈 클리어 파일 A4(2장 세트)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107751/4afa6f1b-d681-4156-95b2-0188920ba776.webp"
-    },
-    "LAST": {
-     "name": "키즈나 피규어",
-     "note": "크기 약 17cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107752/61ff034b-5178-42ed-a5fb-d1a01f5c309a.webp"
-    }
-   }
-  },
-  {
-   "slug": "disney_toy9",
-   "title": "〈토이 스토리〉Toys' Glorious Memories",
-   "titleJa": "〈トイ・ストーリー〉Toys' Glorious Memories",
-   "img": "https://assets.1kuji.com/uploads/product/image/10797/100f8bd0-94b4-40c5-a7b8-63793cbc883d.webp",
-   "date": "12월 19일 발매",
-   "day": 19,
-   "prizes": {
-    "A": {
-     "name": "ROUNDUP피규어",
-     "note": "전1종 · 크기 약 17cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107041/7dbc59f5-8854-46ab-a822-1a318801c1e8.webp"
-    },
-    "B": {
-     "name": "어서 가자! 토코토코피규어",
-     "note": "전1종 · 크기 약 3～5cm（5체 세트）",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107535/72ea2112-8405-43b2-8f69-b5580102d62e.webp"
-    },
-    "C": {
-     "name": "<앤디>의 침대 커버 스타일 담요",
-     "note": "전2종 (선택) · 크기 약 95cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107536/4c052e7f-552a-4fd6-9169-108383e3e7c4.webp"
-    },
-    "D": {
-     "name": "트럼프",
-     "note": "전1종 · 크기 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107537/620762f8-cc8c-4bc5-84cf-f1b9843495be.webp"
-    },
-    "E": {
-     "name": "장난감 스트랩 & 참",
-     "note": "전 4종 (선택) · 사이즈 스트랩 약 5cm, 참 약 1.5~3cm(2개 세트)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107538/69a90abd-4993-4016-82ee-64bbb174c3c8.webp"
-    },
-    "F": {
-     "name": "달라붙다! 마스코트",
-     "note": "전4종 (랜덤) · 크기 약 2～5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107539/a11fe396-76ed-49de-8826-b56fc8ba7a6c.webp"
-    },
-    "G": {
-     "name": "ROUNDUP 플레이트",
-     "note": "전4종 (랜덤) · 크기 약 14cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107540/dad0f4c3-4d45-4e13-8c11-a850d448ef9d.webp"
-    },
-    "H": {
-     "name": "종이 장식",
-     "note": "전 8종 (선택) · 사이즈 갈랜드 약 9cm, 포스터 A3, 태피스트리 약 40cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107541/2fc96431-52ff-4f00-b154-addabb09d4e5.webp"
-    },
-    "I": {
-     "name": "문구 어소트",
-     "note": "전 8종 (선택) · 사이즈 미니 노트 B6, 팝업 메모 약 8cm, 스티커 약 5.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107542/65351cf4-27f3-46a5-8a97-5c6d6c885bac.webp"
-    },
-    "LAST": {
-     "name": "<외계인> BIG 코인 뱅크",
-     "note": "크기 약 30cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107543/012fdddb-c9a8-4852-b564-7da6f40774e6.webp"
-    }
-   }
-  },
-  {
-   "slug": "mrsgreenapple4",
-   "title": "Mrs. GREEN APPLE ～SCENT OF WINTER～",
-   "titleJa": "Mrs. GREEN APPLE ～SCENT OF WINTER～",
-   "img": "https://assets.1kuji.com/uploads/product/image/10830/352938d1-c9ca-4745-b649-51944137ed6e.gif",
-   "date": "12월 19일 발매",
-   "day": 19,
-   "prizes": {
-    "A": {
-     "name": "인형 마스코트",
-     "note": "전3종 (랜덤) · 크기 약 13cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107684/3b00b18d-102a-43da-9f78-814914d499fe.webp"
-    },
-    "B": {
-     "name": "ANTENNA 액세서리",
-     "note": "전1종 · 크기 약 18cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107685/fc7f3373-e06c-497a-8869-2abe61df66bc.webp"
-    },
-    "C": {
-     "name": "컵 & 스탠드",
-     "note": "전1종 · 크기 약 12cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107686/a53488bb-b63e-4b92-b25a-0435868875d9.webp"
-    },
-    "D": {
-     "name": "박제 찻잔",
-     "note": "전1종 · 크기 약 9cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107687/e6c95a8c-2a90-4ca9-8388-dcfc53a03a9b.webp"
-    },
-    "E": {
-     "name": "도자기 컬렉션",
-     "note": "전 6종(선택)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107688/38fd3915-625b-428a-8aae-8e43ad008130.webp"
-    },
-    "F": {
-     "name": "패치 참",
-     "note": "전4종 (랜덤) · 크기 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107689/f1e225dc-b0f2-4b43-a8fb-b21121caa93f.webp"
-    },
-    "G": {
-     "name": "패브릭 컬렉션",
-     "note": "전6종(선택)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107690/de04a5e0-2414-44bd-af1a-7f417a3c84ee.webp"
-    },
-    "H": {
-     "name": "푹신한 고무 참",
-     "note": "전 10종(그 중 시크릿 1종・선택할 수 없다) · 사이즈 약 6 cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107691/d2fd66e6-1788-4bdb-b2c2-fadee11ad90b.webp"
-    },
-    "I": {
-     "name": "데스크탑 컬렉션",
-     "note": "전7종(선택) · 사이즈 페이퍼 냅킨 약 33cm(1종 5장들이), 메모장 약 10cm, 포치 봉투 약 11cm(1종 5장들이), BOX들이 스티커/BOX 약 8cm, 스티커 약 5cm(4장 세트), 클리어 파일 A4, 미니 클리어",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107692/d634b323-54c3-45ab-bf95-e72030568b57.webp"
-    },
-    "LAST": {
-     "name": "스마트폰 스탠드",
-     "note": "크기 약 15cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107693/48b47742-13d5-45b9-80fc-2f151b1a55d8.webp"
-    }
-   }
-  },
-  {
-   "slug": "kimetsu31",
-   "title": "귀멸의 칼날 ～남매의 악마～",
-   "titleJa": "鬼滅の刃 ～兄妹の鬼～",
-   "img": "https://assets.1kuji.com/uploads/product/image/10802/df5a2203-01a3-4b7b-ac71-d3313ebd68df.webp",
-   "date": "12월 21일 발매",
-   "day": 21,
-   "prizes": {
-    "A": {
-     "name": "우수 천원 MASTERLISE",
-     "note": "전1종 · 크기 약 26cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107547/48bdcc2e-b324-4a8f-af37-b449354ecba2.webp"
-    },
-    "B": {
-     "name": "요시타로 MASTERLISE",
-     "note": "전1종 · 크기 약 19cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107694/506486ba-3647-4cde-b18a-16d93e81a09b.webp"
-    },
-    "C": {
-     "name": "초코놋코피규어",
-     "note": "전7종 (랜덤) · 크기 약 4.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107695/7f5c9380-7630-49f5-8e64-fcc6d63d1657.webp"
-    },
-    "D": {
-     "name": "빅 메탈릭 시트",
-     "note": "전1종 · 크기 B3",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107696/4b225285-30c5-4fbd-9f00-9bb81042a4dd.webp"
-    },
-    "E": {
-     "name": "쿤 캐릭터 아크릴 참~귀살대 ver.~",
-     "note": "전11종 (랜덤) · 크기 약 4cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107697/d4307881-41af-4601-9b32-8848161e216c.webp"
-    },
-    "F": {
-     "name": "쿤 캐릭터 아크릴 참 ~ 악마 ver. ~",
-     "note": "전10종 (랜덤) · 크기 약 4cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107698/4259a261-0139-48b9-a316-81dfb61ba7c5.webp"
-    },
-    "G": {
-     "name": "비주얼 포스터",
-     "note": "전8종 (선택) · 크기 A3",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107699/07d6bc12-3d58-4e44-b598-641dc2c9133b.webp"
-    },
-    "LAST": {
-     "name": "타카히메 MASTERLISE",
-     "note": "크기 약 24cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107700/6dc6da32-53eb-492d-ae0e-b0147f3c2bfa.webp"
-    }
-   }
-  },
-  {
-   "slug": "tenipuri4",
-   "title": "새로운 테니스의 왕자 - 내가 위로 갈거야 -",
-   "titleJa": "新テニスの王子様 -オレは上に行くよ-",
-   "img": "https://assets.1kuji.com/uploads/product/image/10798/492b9ae3-8e43-4d42-aec8-ffed1daefa25.webp",
-   "date": "12월 24일 발매",
-   "day": 24,
-   "prizes": {
-    "A": {
-     "name": "에치젠 료마 피규어 MASTERLISE EXPIECE",
-     "note": "전1종 · 크기 약 18cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107035/aef35f7e-edbd-4a2a-a5d0-bccaaa56428f.webp"
-    },
-    "B": {
-     "name": "데즈카 국광 피규어 MASTERLISE EXPIECE",
-     "note": "전1종 · 크기 약 21cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107036/d471a382-f102-4b86-ae02-2177ba070a44.webp"
-    },
-    "C": {
-     "name": "빅 타올",
-     "note": "전2종 (선택) · 크기 약 90cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107622/75c5fa5f-d99e-46f0-9ebe-f58d3794d2cf.webp"
-    },
-    "D": {
-     "name": "반짝반짝 마스코트",
-     "note": "전5종 (선택) · 크기 약 10cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107623/8388cce2-6ea5-493f-9c1d-33bfc6e767d8.webp"
-    },
-    "E": {
-     "name": "건즙 텀블러",
-     "note": "전1종 · 크기 약 11cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107624/ccb3aa3e-f84e-4232-93d6-518518193459.webp"
-    },
-    "F": {
-     "name": "양면 아크릴 스탠드",
-     "note": "전8종 (선택) · 크기 약 12～14cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107625/c4cded25-082a-47ff-9f0d-70410bac4f82.webp"
-    },
-    "G": {
-     "name": "아크릴 참",
-     "note": "전13종 (랜덤) · 크기 약 9.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107626/c35f3e54-a6ee-4bd9-a5de-733d6a93139e.webp"
-    },
-    "H": {
-     "name": "부실의 열쇠풍 아크릴 참",
-     "note": "전9종 (랜덤) · 크기 약 10cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107627/73bcbaff-d9f9-488b-a805-a566beeb45b6.webp"
-    },
-    "I": {
-     "name": "클리어 파일 2장 세트",
-     "note": "전8종 (선택) · 크기 A4（2장 세트）",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107628/b6da0f4a-c356-40c8-bd2a-122c8e2d4b49.webp"
-    },
-    "LAST": {
-     "name": "후지주조 피규어 MASTERLISE EXPIECE",
-     "note": "크기 약 19cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107037/7c435e4a-3302-475e-9c27-26d9e72fa952.webp"
-    }
-   }
-  },
-  {
-   "slug": "pk30th_2-2",
-   "title": "Pokémon 30th ANNIVERSARY vol.2(재판매)",
-   "titleJa": "Pokémon 30th ANNIVERSARY vol.2（再販売）",
-   "img": "https://assets.1kuji.com/uploads/product/image/10814/2c3c33f4-67b6-4240-8e87-fe1a8c0b0ee3.webp",
-   "date": "12월 25일 발매",
-   "day": 25,
-   "prizes": {
-    "A": {
-     "name": "30주년 기념 아크릴 만년 달력",
-     "note": "전1종 · 크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107023/91befa6e-1e53-4855-96d6-2a782d38a6c0.webp"
-    },
-    "B": {
-     "name": "피카츄(메스의 스가타) 30주년 기념 플레이트",
-     "note": "전1종 · 크기 약 19cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107024/33aabf4a-435c-4e91-a922-aad7ff1f5dbe.webp"
-    },
-    "C": {
-     "name": "이슈 지방 여행의 3마리 인형",
-     "note": "전3종 (선택) · 크기 약 13～17cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107025/90ae6d51-7b84-452a-a669-9542077d0b37.webp"
-    },
-    "D": {
-     "name": "카로스 지방 여행의 3마리 인형",
-     "note": "전3종 (선택) · 크기 약 12～14cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107026/43451eb2-68c2-4d2d-823d-d1c15825bfd6.webp"
-    },
-    "E": {
-     "name": "아로라 지방 여행의 3마리 인형",
-     "note": "전3종 (선택) · 크기 약 13cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107028/7ddacea0-b0fc-4a9a-8dac-4115eb29547d.webp"
-    },
-    "F": {
-     "name": "갈랄 지방 여행의 3마리 인형",
-     "note": "전3종 (선택) · 크기 약 11～15cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107027/80cd5e33-b1a2-44bd-be1d-c43d50c98a64.webp"
-    },
-    "G": {
-     "name": "파르데아 지방 여행의 3마리 인형",
-     "note": "전3종 (선택) · 크기 약 14cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107029/7fa8d7f9-a1d9-4cb4-998c-7eb761f8760d.webp"
-    },
-    "H": {
-     "name": "30주년 기념 유리",
-     "note": "전3종 (선택) · 크기 약 14cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107030/96905ebe-6873-4cc7-9f91-4f579ddf53a3.webp"
-    },
-    "I": {
-     "name": "핸드 타올",
-     "note": "전5종 (선택) · 크기 약 23cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107031/242ee316-9a50-4374-bc4c-372610286675.webp"
-    },
-    "J": {
-     "name": "고무 컬렉션",
-     "note": "전 6종 (선택) · 사이즈 타이 약 13cm, 코스터 약 8cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107032/50e9476e-6f6c-49a0-9879-7a0aee05ca5e.webp"
-    },
-    "K": {
-     "name": "30주년 기념 메탈 참",
-     "note": "전15종 (랜덤) · 크기 약 4cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107033/f33cfeac-e558-45d5-a52d-2ae04f333148.webp"
-    },
-    "LAST": {
-     "name": "피카츄(메스의 스가타) 30주년 기념 인형",
-     "note": "크기 본체 약 39cm, 귀 끝까지 약 50cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107034/3bd65342-5fea-469a-adf7-bb0339816597.webp"
-    }
-   }
-  },
-  {
-   "slug": "bluearchive4",
-   "title": "블루 아카이브 vol.4",
-   "titleJa": "ブルーアーカイブ vol.4",
-   "img": "https://assets.1kuji.com/uploads/product/image/10781/7bea4c85-41a1-4364-88e1-a18efa240dab.webp",
-   "date": "12월 26일 발매",
-   "day": 26,
-   "prizes": {
-    "A": {
-     "name": "알(드레스) 피규어 1/7 Gracemaster",
+     "name": "ルナマリア・ホーク MASTERLISE",
      "note": "전1종 · 크기 약 23cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107112/c43be07e-1104-444a-944d-965873439ecf.webp"
-    },
-    "B": {
-     "name": "카요코 (드레스) 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 22cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107113/3e67c104-14f1-42ba-baba-efbd2c11bd10.webp"
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107428/0bcc1053-1e9f-4b69-a20c-c5c6279838d1.webp"
     },
     "C": {
-     "name": "아코 (드레스) 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 24cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107114/e6ec9f09-907e-4b66-8b3c-dffcfb5aa0a9.webp"
+     "name": "レオナード・バルウェイ MASTERLISE",
+     "note": "전1종 · 크기 약 25cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107429/ec13a6ab-4053-48eb-9101-ff5e5b0d9c45.webp"
     },
     "D": {
-     "name": "사오리 (드레스) 피규어 1/7 Gracemaster",
-     "note": "전1종 · 크기 약 24cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107115/568688f2-db8a-4529-b4c9-d58c14de797b.webp"
+     "name": "描きおろし포스터",
+     "note": "전1종 · 크기 A1",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107741/3ed2cceb-06d8-428c-b454-c61d2b6d8b5e.webp"
     },
     "E": {
-     "name": "하이퍼 메가 쿠션 (드레스 일러스트)",
-     "note": "전1종 · 크기 약 80cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107766/b5afdac3-96f5-41b4-bb98-2c5c1e441811.webp"
+     "name": "MSヘッドマグネット",
+     "note": "전2종 (랜덤) · 크기 약 5.5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107430/39ba4082-d08b-4d1d-a79f-5973e360d185.webp"
     },
     "F": {
-     "name": "아크릴 보드 (드레스 일러스트)",
-     "note": "전3종 (선택) · 크기 B5",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107767/35a3815d-b637-446a-8db9-3bc4571eeb76.webp"
+     "name": "클리어 파일セット",
+     "note": "전9종 (선택) · 크기 A4（2장 세트）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107742/cb1d6fbb-95d5-46d7-9747-4714f26a3507.webp"
     },
     "G": {
-     "name": "아크릴 스탠드(드레스 일러스트)",
-     "note": "전9종 (선택) · 크기 약 11cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107768/1fbf26fe-f768-4591-a3a3-131a2d14d641.webp"
+     "name": "아크릴 스탠드",
+     "note": "전18종 (랜덤) · 크기 약 8～10cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107743/276ac5b0-ddbe-4689-be1b-1428c0ee7dfe.webp"
     },
     "H": {
-     "name": "이벤트 초대장 바람 북보드",
-     "note": "전9종 (선택) · 크기 약 17cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107769/34e173da-bf1f-46c9-8061-d4be4f0e921c.webp"
+     "name": "半立体ラバーマスコット",
+     "note": "전4종 (선택) · 크기 약 5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107744/06ab5ebc-9954-4270-ac51-38331903e013.webp"
     },
     "I": {
-     "name": "클리어 포스터",
-     "note": "전9종 (선택) · 크기 A4",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107770/58b930d5-22c4-42f6-aacf-623e0e8b28c1.webp"
-    },
-    "J": {
-     "name": "드레스 일러스트 쿤 캐릭터 참",
-     "note": "전9종 (랜덤) · 크기 약 5.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107771/8fe2bb9a-dbbb-4255-8b29-9d243398ce5b.webp"
+     "name": "ツレッツ！ マスコット피규어",
+     "note": "전3종 (선택) · 크기 약 5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107745/4b27d8b2-66a3-4395-b07e-46bed8c8cdae.webp"
     },
     "LAST": {
-     "name": "히나 (드레스) 피규어 1/7 Gracemaster",
-     "note": "크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107116/49b4b9e6-53ad-4287-9b9a-24679f156f37.webp"
+     "name": "ラクス・クライン MASTERLISE",
+     "note": "크기 약 22cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107431/33449d26-4013-40d5-baa3-b069523c2a49.webp"
     }
    }
   },
   {
-   "slug": "harrypotter6",
-   "title": "Harry Potter ～Welcome to Hogwarts～",
-   "titleJa": "Harry Potter ～Welcome to Hogwarts～",
-   "img": "https://assets.1kuji.com/uploads/product/image/10810/e3187d38-5f71-46ce-9f14-926918ca60c1.webp",
-   "date": "12월 26일 발매",
-   "day": 26,
+   "slug": "deathnote2",
+   "title": "DEATH NOTE 2",
+   "titleJa": "DEATH NOTE 2",
+   "img": "https://assets.1kuji.com/uploads/product/image/10809/035f73bf-66dc-472c-b266-7489ef5b7f65.webp",
+   "date": "1월 16일 발매",
+   "day": 16,
    "prizes": {
     "A": {
-     "name": "타임 터너 회중 시계",
-     "note": "전1종 · 크기 약 5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107716/834eda69-5701-413e-a686-fce70800f947.webp"
+     "name": "夜神月 피규어",
+     "note": "전1종 · 크기 약 22cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107772/9b7fefb6-6947-4cb2-8f05-d7c3ca78d2a1.webp"
     },
     "B": {
-     "name": "호그와트 액세서리 BOX",
-     "note": "전 2종 (선택) ·사이즈 BOX 약 18 cm, 핀즈·참 약 4 cm(3~4개 세트)",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107717/6e6d651b-cd09-4aca-8ee6-acc09d563973.webp"
+     "name": "弥海砂 피규어",
+     "note": "전1종 · 크기 약 19cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107758/eec485e9-86c2-404a-8946-c664afaab339.webp"
     },
     "C": {
-     "name": "애니버서리 플레이트",
-     "note": "전2종 (선택) · 크기 약 15cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107718/1984c3ef-0db3-49a3-a89d-84aaaa9def0a.webp"
+     "name": "ニア 피규어",
+     "note": "전1종 · 크기 약 16cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107110/f1a203e3-fa7e-49c2-98aa-fe0c130872f3.webp"
     },
     "D": {
-     "name": "호그와트 기숙사 머플러 타올",
-     "note": "전4종 (랜덤) · 크기 약 114cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107719/5724b34f-ff79-4107-b5a1-6c9f636ea399.webp"
+     "name": "メロ 피규어",
+     "note": "전1종 · 크기 약 13cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107111/f10e757f-2a9e-40ca-bf0e-7cb7e7101fd0.webp"
     },
     "E": {
-     "name": "마법 생물 & 마법 식물 COCOPOCCH!",
-     "note": "전4종 (랜덤) · 크기 약 6.5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107720/4d45eeb9-7b94-4367-a9ec-04041148268a.webp"
+     "name": "レム すり抜けマグネット",
+     "note": "전1종 · 크기 약 14cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107759/add5ba63-faf0-4fc4-ba89-34eb2e5f40c2.webp"
     },
     "F": {
-     "name": "패트로나스 루미너스 플레이트",
-     "note": "전8종 (랜덤) · 크기 약 10cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107721/1bf864a7-75d2-479d-9d09-894a81b69950.webp"
+     "name": "ニアの指人形 MASTERELIVE COLLECTION",
+     "note": "전5종 (랜덤) · 크기 약 6cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107790/2ad43ac3-792e-4785-b3e6-d9a49bd62151.webp"
     },
     "G": {
-     "name": "오로라 매직 참",
-     "note": "전7종 (랜덤) · 크기 약 5cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107722/44bb1743-8b5c-486d-860e-d41536fe8512.webp"
+     "name": "メタリック포스터",
+     "note": "전11종 (선택) · 크기 A3",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107791/1636414a-368e-4124-bea5-714f98e90254.webp"
     },
     "H": {
-     "name": "영화 디자인 아트 포스터",
-     "note": "전8종 (선택) · 크기 A3",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107723/e9bc240c-3efe-4348-93a0-e7559cb98ff8.webp"
+     "name": "아크릴 스탠드",
+     "note": "전12종 (랜덤) · 크기 약 6～10cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107792/e7cd6d97-f6c7-42ed-b9b0-03a8d7b33455.webp"
     },
     "I": {
-     "name": "필름 에디션 스티커 세트",
-     "note": "전8종 (선택) · 크기 약 3.5～7cm（5장 세트）",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107724/481b6e38-a2fc-484a-b59c-eb951fae9636.webp"
+     "name": "클리어 파일＆스티커セット",
+     "note": "전13종 (선택) · 크기 클리어 파일 A4, 스티커 약 5～8cm（2장 세트）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107757/730ba1d4-d677-40eb-b3eb-58013ce367b8.webp"
     },
     "LAST": {
-     "name": "분류 모자 랜덤 라이트",
-     "note": "크기 약 20cm",
-     "img": "https://assets.1kuji.com/uploads/product_item/image/107725/879b16c6-67ed-4a3e-8689-1b2a930f8a1b.webp"
+     "name": "L 피규어",
+     "note": "크기 약 15cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107544/d596e75e-aa3d-4159-a06a-b76d44aa43ba.webp"
+    }
+   }
+  },
+  {
+   "slug": "db_ac-2",
+   "title": "ドラゴンボール ASSEMBLE COLLECTION ～孫悟空少年期編～（再販売）",
+   "titleJa": "ドラゴンボール ASSEMBLE COLLECTION ～孫悟空少年期編～（再販売）",
+   "img": "https://assets.1kuji.com/uploads/product/image/10823/1b8bd80c-15bc-4de7-8c90-bbeaaf379ba4.webp",
+   "date": "1월 16일 발매",
+   "day": 16,
+   "prizes": {
+    "A": {
+     "name": "孫悟空・占いババ・孫悟飯 ASSEMBLE피규어",
+     "note": "전4종 (선택) · 크기 약 6cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107781/c07a89bb-981d-4646-97bb-7994ddf34d9b.webp"
+    },
+    "B": {
+     "name": "亀仙人・ウミガメ・牛魔王 ASSEMBLE피규어",
+     "note": "전4종 (선택) · 크기 약 7cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107782/e27657cb-a353-4d6d-b470-d79f4791e0b3.webp"
+    },
+    "C": {
+     "name": "ブルマ・チチ・ランチ ASSEMBLE피규어",
+     "note": "전4종 (선택) · 크기 약 6.5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107783/bbcbea8a-e8eb-422d-95be-8bce14819e2a.webp"
+    },
+    "D": {
+     "name": "クリリン・ウーロン・ヤムチャ＆プーアル ASSEMBLE피규어",
+     "note": "전4종 (선택) · 크기 약 4.5～8.5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107784/c114a483-6808-400c-9987-2c3423ad785f.webp"
+    },
+    "E": {
+     "name": "天津飯・餃子 ASSEMBLE피규어",
+     "note": "전2종 (선택) · 크기 약 4.5～8cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107785/a987d270-2349-46bc-9167-b27a8e073117.webp"
+    },
+    "F": {
+     "name": "ピラフ・シュウ・マイ ASSEMBLE피규어",
+     "note": "전3종 (선택) · 크기 약 5～8.5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107786/ba3fd3e0-a2b0-447f-a530-4a0052ff264b.webp"
+    },
+    "G": {
+     "name": "カリン・ヤジロベー・ウパ ASSEMBLE피규어",
+     "note": "전3종 (선택) · 크기 약 4～7cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107787/2b524dcd-9fd8-4927-aaed-6755d0d7f65a.webp"
+    },
+    "H": {
+     "name": "아크릴 스탠드",
+     "note": "전10종 (선택) · 크기 약 7～12cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107788/743d8a3d-5650-4d9c-be6c-57c8790e0a41.webp"
+    },
+    "LAST": {
+     "name": "THE GIGANT NAME ドラゴンボール",
+     "note": "크기 약 43cm（マーク部分 약 15cm, アルファベット部分 약 28cm, カタカナ部分 약 10cm）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107789/5e855a0d-ae59-4e0e-983f-6055c02cd762.webp"
+    }
+   }
+  },
+  {
+   "slug": "shigureui2",
+   "title": "しぐれうい ～Sweet Moments～",
+   "titleJa": "しぐれうい ～Sweet Moments～",
+   "img": "https://assets.1kuji.com/uploads/product/image/10755/2527c59f-d383-43e5-a979-4acc8f5c8190.webp",
+   "date": "1월 23일 발매",
+   "day": 23,
+   "prizes": {
+    "A": {
+     "name": "しぐれうい 피규어 1/7 Gracemaster",
+     "note": "전1종 · 크기 약 21cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107895/bd399d6a-1c81-446a-85d8-87f87502e148.webp"
+    },
+    "LAST": {
+     "name": "しぐれうい 피규어 1/7 Gracemaster ～あげないが？ver.～",
+     "note": "크기 약 21cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107896/f0ee8f51-5313-4f40-9a59-81494989acb1.webp"
+    }
+   }
+  },
+  {
+   "slug": "koidomo",
+   "title": "초콧토 恋せよまやかし天使ども",
+   "titleJa": "ちょこっと 恋せよまやかし天使ども",
+   "img": "https://assets.1kuji.com/uploads/product/image/10866/c72e987a-e815-4b72-b589-a292efa78d49.webp",
+   "date": "1월 27일 발매",
+   "day": 27,
+   "prizes": {
+    "A": {
+     "name": "おめかしアクリル リップスタンド",
+     "note": "전2종 (선택) · 크기 약 12.5～14.5cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107897/9e1dc307-0368-4c06-a2b2-8168a2f18f02.webp"
+    },
+    "B": {
+     "name": "아크릴 참",
+     "note": "전4종 (랜덤) · 크기 약 7cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107898/2ae10488-236c-4840-a7c2-4685138153a1.webp"
+    },
+    "C": {
+     "name": "클리어 파일",
+     "note": "전4종 (선택) · 크기 A4（2장 세트）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107899/d374bc5c-f680-48d0-9341-6ebde447c254.webp"
+    },
+    "D": {
+     "name": "스티커セット",
+     "note": "전6종 (선택) · 크기 약 6.5cm（3장 세트）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107900/45eb70dd-ade0-458a-8072-5418e5fed73e.webp"
+    },
+    "LAST": {
+     "name": "おめかしアクリル アクセサリースタンド",
+     "note": "크기 약 15cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107901/0c6a82c8-e0fd-4d49-8773-02fa323076fe.webp"
+    }
+   }
+  },
+  {
+   "slug": "tokyoghoul8",
+   "title": "東京喰種",
+   "titleJa": "東京喰種",
+   "img": "https://assets.1kuji.com/uploads/product/image/10818/ff179e44-71bc-4e4d-b477-8b47eb5314b8.gif",
+   "date": "1월 30일 발매",
+   "day": 30,
+   "prizes": {
+    "A": {
+     "name": "金木 研 MASTERLISE",
+     "note": "전1종 · 크기 頭部まで 약 24.5cm（全高 약 25.5cm）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107194/690a52e1-539c-4f9e-adb3-23465fb0890e.webp"
+    },
+    "B": {
+     "name": "霧嶋董香 MASTERLISE",
+     "note": "전1종 · 크기 頭部まで 약 23cm（全高 약 30cm）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107195/adca9b48-dfb8-4eee-8e3f-805c57b06e59.webp"
+    },
+    "C": {
+     "name": "“あんていく”のティーカップ",
+     "note": "전1종 · 크기 カップ 약 8cm, ソーサー 약 14cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107815/7bdd6de5-ddaf-4e78-87c6-9d55ded7f335.webp"
+    },
+    "D": {
+     "name": "フォルテッシモ！なハンカチ",
+     "note": "전1종 · 크기 약 30cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107816/2ec64f28-a36d-4207-9fa0-7709fd1125a8.webp"
+    },
+    "E": {
+     "name": "きららいずマスコット",
+     "note": "전2종 (선택) · 크기 약 10cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107817/f0d490d1-b879-47dd-a02d-05c7e1f6fd79.webp"
+    },
+    "F": {
+     "name": "オーロラ포스터",
+     "note": "전10종 (선택) · 크기 A3",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107818/f1ecf372-b664-46f8-abae-34723c133c87.webp"
+    },
+    "G": {
+     "name": "ラバーコレクション",
+     "note": "전10종 (선택) · 크기 ラバー참 약 7cm, ラバータイ 약 13cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107819/3a22ea90-ecfe-4861-ad20-2de77f74db02.webp"
+    },
+    "H": {
+     "name": "ステーショナリーアソート",
+     "note": "전10종 (선택) · 크기 ノート B6, 스티커 약 6cm（5장 세트）",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107820/a7205f73-ebea-4a17-ad71-66ce5b0f891a.webp"
+    },
+    "LAST": {
+     "name": "梟 MASTERLISE EXTRA",
+     "note": "크기 약 30cm",
+     "img": "https://assets.1kuji.com/uploads/product_item/image/107196/1f5edc93-0826-484c-adda-f9c02bf6c54e.webp"
     }
    }
   }
